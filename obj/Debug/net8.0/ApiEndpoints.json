@@ -1,0 +1,12 @@
+[
+  {
+    "ContainingType": "StlController",
+    "Method": "List",
+    "RelativePath": "api/stl/list",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]
